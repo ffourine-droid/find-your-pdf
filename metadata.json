@@ -1,0 +1,5 @@
+{
+  "name": "LibriVault - Personal Book Manager",
+  "description": "A secure personal library manager that organizes PDF and audio books with Google Drive integration.",
+  "requestFramePermissions": []
+}
